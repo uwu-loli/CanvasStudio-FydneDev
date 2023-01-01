@@ -1,0 +1,8 @@
+{
+  "name": "CanvasStudio-FydneDev",
+  "original_name": "fydnedev",
+  "type": "web-app",
+  "stack": "Fastify 4.x, EJS, Canvas API",
+  "year": "2023",
+  "description": "Интерактивная веб-платформа с Canvas-рендерингом и EJS темплейтами"
+}
